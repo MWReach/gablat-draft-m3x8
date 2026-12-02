@@ -83,7 +83,22 @@ h3{font-size:1.15rem}
 .site-footer .small{color:#8b9aa8}
 .sticky{position:fixed;inset:auto 0 0 0;display:flex;gap:8px;padding:8px;background:var(--navy);z-index:30;box-shadow:0 -4px 14px rgba(0,0,0,.25)}
 .sticky .btn{flex:1;padding:12px}
+.types{display:grid;gap:16px;margin-top:24px}
+.type{background:var(--navy);color:#fff;border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.type h3{color:#fff;font-size:1.3rem}
+.type p{margin:0 0 10px;color:#dbe4ec;flex:1}
+.tag{align-self:flex-start;background:var(--amber);color:var(--navy);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;padding:4px 10px;border-radius:99px}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px}
+.steps li{display:flex;flex-direction:column;gap:2px;border-left:5px solid var(--amber);background:var(--bg);padding:14px 16px;border-radius:var(--r)}
+.steps span{color:#3b4855}
+.quotes{display:grid;gap:16px;margin-top:24px}
+.quote{margin:0;background:#fff;border-radius:var(--r);padding:22px;border:1px solid #dde2e7}
+.quote p{margin:0 0 10px;font-size:1.05rem}
+.quote footer{font-weight:700;color:var(--steel)}
 @media (min-width:860px){
+  .types{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .quotes{grid-template-columns:1fr 1fr}
   body{padding-bottom:0}
   .sticky{display:none}
   .nav{display:flex;gap:22px}

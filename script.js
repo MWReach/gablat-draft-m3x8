@@ -22,3 +22,12 @@
       .then(function(){btn.disabled=false;});
   });
 })();
+(function(){
+  var msg=document.getElementById('f-msg');
+  if(!msg)return;
+  document.querySelectorAll('[data-type]').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(!msg.value){msg.value='Hello, I would like to talk to you about a '+a.getAttribute('data-type').toLowerCase()+' project.';}
+    });
+  });
+})();
